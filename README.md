@@ -1,22 +1,17 @@
-# Artificial Intelligence Practicals – Unit 1 & Unit 2
+# Artificial Intelligence Practicals – Unit 1, Unit 2, Unit 3 & Unit 4
 
-Welcome to my **Artificial Intelligence Practical Repository**. This repository contains practical programs implemented using **Prolog** as part of the B.Tech Computer Science and Engineering (AI & ML) curriculum.
+Welcome to my **Artificial Intelligence Practical Repository**. This repository contains practical programs completed as part of the B.Tech Computer Science and Engineering curriculum, with a specialization in **Artificial Intelligence and Machine Learning**.
 
-The repository covers Unit 1 – Introduction to AI and Intelligent Agents and Unit 2 – Problem Solving and Searching. It includes implementations of knowledge representation, recursion, list operations, graph searching and optimization algorithms.
+The repository covers four units of the Artificial Intelligence subject, including knowledge representation, intelligent agents, problem-solving and search algorithms, logical reasoning, probabilistic reasoning, and game-playing techniques.
 
 ## 📚 Units Covered
 
 - **Unit 1:** Introduction to AI and Intelligent Agents
 - **Unit 2:** Problem Solving and Searching
+- **Unit 3:** Knowledge Representation and Reasoning
+- **Unit 4:** Reasoning Under Uncertainty and Game Playing
 
-## 🛠️ Technologies Used
-
-- Programming Language: Prolog
-- Prolog Environment: SWI-Prolog
-- Code Editor: VS Code
-- Version Control: Git and GitHub
-
-## 📂 Practical List
+## 🗂️ Practical List
 
 ### Unit 1 – Introduction to AI and Intelligent Agents
 
@@ -40,71 +35,141 @@ The repository covers Unit 1 – Introduction to AI and Intelligent Agents and U
 | 11 | Represent a Map-Coloring Problem as a CSP and Solve It Using Backtracking |
 | 12 | Solve the N-Queens Problem Using Backtracking |
 
+### Unit 3 – Knowledge Representation and Reasoning
+
+| Practical No. | Practical Name |
+|---|---|
+| 13 | Represent the Classic AI Blocks World Problem and Check the Validity of Stacking States |
+| 14 | Recommend Elective Courses Based on Student Interests and Skills |
+| 15 | Apply the Resolution Principle and Unification to Prove a Theorem in First Order Logic |
+| 16 | Represent Knowledge Using a Semantic Network and Infer New Facts Using Forward Chaining |
+| 17 | Create a Legal Eligibility Checker Using Rule-Based Reasoning |
+| 18 | Build a Rule-Based Expert System for Fault Diagnosis Using IF-THEN Production Rules |
+
+### Unit 4 – Reasoning Under Uncertainty and Game Playing
+
+| Practical No. | Practical Name |
+|---|---|
+| 19 | Calculate Conditional and Posterior Probabilities Using Bayes' Theorem for a Diagnostic Scenario |
+| 20 | Implement a Bayesian Network (e.g., Burglary-Alarm Problem) to Compute Joint Probabilities |
+| 21 | Handle Uncertain Reasoning Using Confidence Values and Probability Weights |
+| 22 | Predict Weather Conditions Using Probabilistic/Bayesian Reasoning Based on Observations |
+| 23 | Implement a 3×3 Tic-Tac-Toe Game-Playing Agent Using Min-Max Game-Tree Heuristics |
+| 24 | Implement Alpha-Beta Pruning to Improve the Efficiency of Min-Max Search on a Game Tree |
+
+## 🛠️ Technologies Used
+
+| Units | Programming Language | Software / Environment |
+|---|---|---|
+| Unit 1 & Unit 2 | Prolog | SWI-Prolog |
+| Unit 3 & Unit 4 | Python | Python 3.x |
+| All Units | Code Editor | Visual Studio Code |
+| All Units | Version Control | Git and GitHub |
+
 ## 💻 Software Requirements
 
 1. Windows, Linux or macOS
-2. SWI-Prolog
-3. VS Code or any text editor
+2. **SWI-Prolog** – required for Unit 1 and Unit 2 practicals.
+3. **Python 3.x** – required for Unit 3 and Unit 4 practicals.
+4. **Visual Studio Code** or any suitable text editor.
+5. Git (optional, for cloning and managing the repository).
 
-**Download SWI-Prolog:**
+### Download the Required Software
 
-https://www.swi-prolog.org/download/stable
+- SWI-Prolog: https://www.swi-prolog.org/download/stable
+- Python: https://www.python.org/downloads/
+- Visual Studio Code: https://code.visualstudio.com/
+- Git: https://git-scm.com/downloads
 
 ## 🚀 How to Run the Programs
 
-Follow these steps to execute the practical programs:
+### 1. Running Prolog Programs (Unit 1 & Unit 2)
 
-1. Install SWI-Prolog on your computer.
-2. Download or clone this repository.
-3. Open SWI-Prolog.
-4. Navigate to the folder containing the practical file.
-5. Load the required Prolog file.
-
-Example:
+1. Install SWI-Prolog.
+2. Clone or download this repository.
+3. Open SWI-Prolog or its terminal.
+4. Navigate to the folder containing the required `.pl` file, or provide its full path.
+5. Load the Prolog file:
 
 ```prolog
-?- ['Practical-02-Arithmetic-Factorial-Fibonacci.pl'].
+?- ['path/to/your-practical-file.pl'].
 ```
 
-6. Execute the required query.
+6. Execute the query defined for that practical.
 
-Example:
+**Example:**
 
 ```prolog
 ?- factorial(5, F).
 ```
 
-Output:
+**Output:**
 
 ```text
 F = 120.
 ```
 
-**Note:** Load and execute each practical separately to avoid conflicts between predicates.
+**Note:** Replace the example filename and query with the actual file and predicate names in the practical you want to execute.
+
+### 2. Running Python Programs (Unit 3 & Unit 4)
+
+1. Install Python 3.x.
+2. Open the repository folder in Visual Studio Code.
+3. Open the required `.py` file from the Unit 3 or Unit 4 folder.
+4. Open the VS Code terminal using **Terminal → New Terminal**.
+5. Run the program using:
+
+```bash
+python path/to/your-practical-file.py
+```
+
+On Windows, you can also use:
+
+```powershell
+py path/to/your-practical-file.py
+```
+
+**Examples:**
+
+```bash
+python unit3_practicals/practical_13_blocks_world.py
+```
+
+```bash
+python unit4_practicals/practical_23_tic_tac_toe_minimax.py
+```
+
+6. Enter the requested input in the terminal, if prompted.
+
+**Note:** The Python folder names and filenames in these examples should match the actual names in your repository. Some practicals use predefined example data, while others accept input through the terminal.
 
 ## 🎯 Learning Objectives
 
-Through these practical exercises, I aim to understand:
+Through these practicals, I aim to understand and implement:
 
-- Fundamentals of Artificial Intelligence.
-- Knowledge representation using Prolog.
-- Facts, predicates, rules and logical queries.
-- Recursion and list manipulation.
-- Graph traversal and searching algorithms.
-- Heuristic-based search techniques.
-- Optimization algorithms.
-- Constraint Satisfaction Problems (CSP).
-- Backtracking techniques and problem solving.
+- Fundamentals of Artificial Intelligence and intelligent agents.
+- Knowledge representation using facts, predicates, rules and logical reasoning.
+- Recursion and list operations in Prolog.
+- Graph traversal and heuristic search algorithms, including BFS, Greedy Best-First Search and A*.
+- Optimization techniques such as Hill Climbing and Simulated Annealing.
+- Constraint Satisfaction Problems (CSP) and Backtracking.
+- First-order logic, unification, resolution and forward chaining.
+- Semantic networks and rule-based expert systems.
+- Conditional probability, Bayes' Theorem and Bayesian Networks.
+- Uncertain reasoning using confidence values and probability weights.
+- Game-tree search using Minimax and Alpha-Beta Pruning.
 
-## 📖 Learning Outcomes
+## 📈 Learning Outcomes
 
-After completing these practicals, students will be able to:
+After completing these practicals, students should be able to:
 
-- Develop simple knowledge-based systems.
-- Implement basic AI searching algorithms.
-- Solve optimization problems using AI techniques.
-- Represent problems using logical rules and constraints.
-- Apply backtracking to solve classical AI problems.
+- Develop basic knowledge-based systems and intelligent-agent concepts.
+- Represent and solve problems using logical rules and predicates.
+- Implement searching and optimization algorithms.
+- Apply backtracking to solve constraint-based problems.
+- Use probabilistic reasoning to handle uncertainty.
+- Build simple expert systems for rule-based decision-making.
+- Understand adversarial search and game-playing algorithms.
 
 ## 👨‍💻 Author
 
@@ -123,4 +188,4 @@ If you find this repository useful, feel free to explore the programs and learn 
 
 ---
 
-**Artificial Intelligence Practicals | Unit 1 & Unit 2**
+**Artificial Intelligence Practicals | Unit 1, Unit 2, Unit 3 & Unit 4**
