@@ -1,4 +1,4 @@
-# Artificial Intelligence Practicals – Unit 1, Unit 2, Unit 3, Unit 4 & Unit 5
+# Artificial Intelligence And Machine Learning Practicals – Unit 1, Unit 2, Unit 3, Unit 4 & Unit 5
 
 Welcome to my **Artificial Intelligence Practical Repository**. This repository contains practical programs completed as part of the B.Tech Computer Science and Engineering curriculum, with a specialization in **Artificial Intelligence and Machine Learning**.
 
