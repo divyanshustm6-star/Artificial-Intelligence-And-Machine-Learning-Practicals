@@ -1,8 +1,8 @@
-# Artificial Intelligence Practicals – Unit 1, Unit 2, Unit 3 & Unit 4
+# Artificial Intelligence Practicals – Unit 1, Unit 2, Unit 3, Unit 4 & Unit 5
 
 Welcome to my **Artificial Intelligence Practical Repository**. This repository contains practical programs completed as part of the B.Tech Computer Science and Engineering curriculum, with a specialization in **Artificial Intelligence and Machine Learning**.
 
-The repository covers four units of the Artificial Intelligence subject, including knowledge representation, intelligent agents, problem-solving and search algorithms, logical reasoning, probabilistic reasoning, and game-playing techniques.
+The repository covers five units of the Artificial Intelligence subject, including knowledge representation, intelligent agents, problem-solving and search algorithms, logical reasoning, probabilistic reasoning, game-playing techniques, machine learning, data preprocessing, model evaluation and classification algorithms.
 
 ## 📚 Units Covered
 
@@ -10,6 +10,7 @@ The repository covers four units of the Artificial Intelligence subject, includi
 - **Unit 2:** Problem Solving and Searching
 - **Unit 3:** Knowledge Representation and Reasoning
 - **Unit 4:** Reasoning Under Uncertainty and Game Playing
+- **Unit 5:** Machine Learning, Data Preprocessing and Model Evaluation
 
 ## 🗂️ Practical List
 
@@ -57,29 +58,45 @@ The repository covers four units of the Artificial Intelligence subject, includi
 | 23 | Implement a 3×3 Tic-Tac-Toe Game-Playing Agent Using Min-Max Game-Tree Heuristics |
 | 24 | Implement Alpha-Beta Pruning to Improve the Efficiency of Min-Max Search on a Game Tree |
 
+### Unit 5 – Machine Learning, Data Preprocessing and Model Evaluation
+
+| Practical No. | Practical Name |
+|---|---|
+| 25 | Compute Probabilities Using the Naive Bayes Classification Approach for a Small Dataset |
+| 26 | Normalize Numerical Data Using Min-Max Scaling and Standardization |
+| 27 | Implement Student Exam Performance Prediction Using Attendance and Internal Assessment Scores |
+| 28 | Demonstrate the Bias-Variance Tradeoff by Testing a Model with Varying Complexity |
+| 29 | Calculate Classification Accuracy Using a Confusion Matrix (TP, TN, FP and FN) |
+| 30 | Implement a Distance-Based or Rule-Based Loan Approval Classification Algorithm and Evaluate It Using Precision, Recall and F1-Score |
+
 ## 🛠️ Technologies Used
 
-| Units | Programming Language | Software / Environment |
+| Units | Programming Language | Software / Libraries |
 |---|---|---|
 | Unit 1 & Unit 2 | Prolog | SWI-Prolog |
 | Unit 3 & Unit 4 | Python | Python 3.x |
+| Unit 5 | Python | Python 3.x, Pandas, NumPy, Scikit-learn |
 | All Units | Code Editor | Visual Studio Code |
 | All Units | Version Control | Git and GitHub |
 
 ## 💻 Software Requirements
 
-1. Windows, Linux or macOS
-2. **SWI-Prolog** – required for Unit 1 and Unit 2 practicals.
-3. **Python 3.x** – required for Unit 3 and Unit 4 practicals.
+1. Windows, Linux or macOS.
+2. **SWI-Prolog** – Required for Unit 1 and Unit 2 practicals.
+3. **Python 3.x** – Required for Unit 3, Unit 4 and Unit 5 practicals.
 4. **Visual Studio Code** or any suitable text editor.
-5. Git (optional, for cloning and managing the repository).
+5. **Git** – Optional, for cloning and managing the repository.
+6. **Python Libraries** – Pandas, NumPy and Scikit-learn for Unit 5 practicals.
 
 ### Download the Required Software
 
 - SWI-Prolog: https://www.swi-prolog.org/download/stable
 - Python: https://www.python.org/downloads/
 - Visual Studio Code: https://code.visualstudio.com/
-- Git: https://git-scm.com/downloads
+- Git: https://git-scm.com/downloads/
+- Pandas: https://pandas.pydata.org/
+- NumPy: https://numpy.org/
+- Scikit-learn: https://scikit-learn.org/
 
 ## 🚀 How to Run the Programs
 
@@ -141,7 +158,59 @@ python unit4_practicals/practical_23_tic_tac_toe_minimax.py
 
 6. Enter the requested input in the terminal, if prompted.
 
-**Note:** The Python folder names and filenames in these examples should match the actual names in your repository. Some practicals use predefined example data, while others accept input through the terminal.
+### 3. Running Python Programs (Unit 5)
+
+1. Install Python 3.x.
+2. Open the repository folder in Visual Studio Code.
+3. Install the required Python libraries.
+
+```bash
+pip install pandas numpy scikit-learn
+```
+
+4. Open the required `.py` file from the Unit 5 folder.
+5. Open the VS Code terminal using **Terminal → New Terminal**.
+6. Run the program:
+
+```bash
+python path/to/your-practical-file.py
+```
+
+On Windows, you can also use:
+
+```powershell
+py path/to/your-practical-file.py
+```
+
+**Examples:**
+
+```bash
+python unit5_practicals/practical_25_naive_bayes.py
+```
+
+```bash
+python unit5_practicals/practical_26_data_normalization.py
+```
+
+```bash
+python unit5_practicals/practical_27_student_performance_prediction.py
+```
+
+```bash
+python unit5_practicals/practical_28_bias_variance_tradeoff.py
+```
+
+```bash
+python unit5_practicals/practical_29_confusion_matrix_accuracy.py
+```
+
+```bash
+python unit5_practicals/practical_30_loan_approval_classification.py
+```
+
+7. Enter the required input in the terminal whenever prompted.
+
+**Note:** The folder names and filenames used in the examples should match the actual names in your repository. Some practicals use predefined datasets, while others accept input through the terminal.
 
 ## 🎯 Learning Objectives
 
@@ -158,6 +227,13 @@ Through these practicals, I aim to understand and implement:
 - Conditional probability, Bayes' Theorem and Bayesian Networks.
 - Uncertain reasoning using confidence values and probability weights.
 - Game-tree search using Minimax and Alpha-Beta Pruning.
+- Naive Bayes classification for probabilistic prediction.
+- Data preprocessing using Min-Max Scaling and Standardization.
+- Student performance prediction using machine learning classifiers.
+- Understanding the Bias-Variance Tradeoff and model complexity.
+- Classification evaluation using confusion matrices.
+- Performance measurement using Accuracy, Precision, Recall and F1-Score.
+- Rule-based and distance-based classification for loan approval prediction.
 
 ## 📈 Learning Outcomes
 
@@ -170,6 +246,11 @@ After completing these practicals, students should be able to:
 - Use probabilistic reasoning to handle uncertainty.
 - Build simple expert systems for rule-based decision-making.
 - Understand adversarial search and game-playing algorithms.
+- Apply machine learning algorithms to real-world classification problems.
+- Perform data preprocessing and feature scaling.
+- Build predictive models using classification techniques.
+- Understand model complexity and the Bias-Variance Tradeoff.
+- Evaluate classification models using different performance metrics.
 
 ## 👨‍💻 Author
 
@@ -188,4 +269,4 @@ If you find this repository useful, feel free to explore the programs and learn 
 
 ---
 
-**Artificial Intelligence Practicals | Unit 1, Unit 2, Unit 3 & Unit 4**
+**Artificial Intelligence Practicals | Unit 1, Unit 2, Unit 3, Unit 4 & Unit 5**
